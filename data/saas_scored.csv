@@ -1,24 +1,24 @@
 Ticker,Archetype,Name,Price,EV/FCF,EV/Revenue,FCF Margin,Op Margin,Gross Margin,GM Trend (3Y),Rev CAGR (3Y),Rev Growth (YoY),ROIC Trend (3Y),FCF Margin Trend (3Y),Rule of 40,NRR,R&D Intensity,Revenue per Employee ($K),Net Debt/EBITDA,Interest Coverage,Last Updated,Quality Score,Valuation Score,Verdict,AI Exposure,Growth Stage
-CRM,Enterprise_SaaS,"Salesforce, Inc.",183.14,10.25,4.14,40.4,21.5,77.3,4.3,9.8,10.8,7.5,14.5,51.2,,13.6,527.3,2.4,,2026-12-03,83.0,60,Buy,Compounder,False
-HUBS,Enterprise_SaaS,"HubSpot, Inc.",191.27,12.67,2.31,18.2,5.5,83.0,1.6,21.8,17.1,5.6,7.9,35.3,,25.3,403.9,-4.84,252.92,2026-12-03,65.8,80,Buy,Compounder,False
-WDAY,Enterprise_SaaS,"Workday, Inc.",170.55,12.88,3.95,30.6,12.8,75.9,3.2,15.4,11.2,8.1,8.3,41.8,,25.7,498.0,0.33,14.97,2026-12-03,79.4,80,Buy,Exposed,False
-INTU,Enterprise_SaaS,Intuit Inc.,272.51,10.72,3.38,31.6,29.8,80.6,2.0,14.3,12.1,6.9,6.9,43.7,,15.4,1178.3,0.33,28.11,2026-12-03,82.0,80,Buy,Compounder,False
-NOW,Enterprise_SaaS,"ServiceNow, Inc.",87.74,16.49,6.15,37.3,12.8,73.1,-0.8,22.4,20.5,5.3,4.1,57.8,,19.2,528.7,1.18,140.65,2026-12-03,78.6,60,Buy,Compounder,False
-ADBE,Enterprise_SaaS,Adobe Inc.,217.81,9.19,3.31,36.0,36.3,89.3,1.6,10.5,12.9,13.5,-0.6,48.9,,16.5,828.1,0.12,37.71,2026-12-03,81.8,80,Buy,Compounder,False
-TEAM,Enterprise_SaaS,Atlassian Corporation,142.33,18.0,5.2,28.9,7.6,85.8,2.8,23.0,23.7,15.8,-3.8,52.6,,47.3,519.7,0.16,13.77,2026-12-03,71.8,60,Buy,Compounder,False
-SAP,Enterprise_SaaS,SAP  SE,202.16,23.2,5.91,25.5,29.1,73.6,0.1,7.6,13.2,5.6,6.7,38.7,,16.8,348.3,-0.03,24.91,2026-12-03,73.8,60,Buy,Exposed,False
-PAYC,Enterprise_SaaS,"Paycom Software, Inc.",249.01,19.47,5.41,27.8,33.9,88.4,-1.4,14.3,10.2,1.5,3.1,38.0,,12.9,379.7,0.75,245.56,2026-12-03,71.2,60,Buy,Neutral,False
-PCTY,Enterprise_SaaS,Paylocity Holding Corporation,183.14,18.28,5.24,28.7,21.7,68.9,0.4,14.7,10.7,4.3,5.8,39.4,,12.2,263.0,-0.02,,2026-12-03,72.2,60,Buy,Neutral,False
-NICE,Enterprise_SaaS,NICE Ltd,86.63,8.73,1.5,17.2,17.2,64.0,-2.2,10.5,8.0,7.5,2.9,25.2,,11.5,325.0,-0.34,,2026-12-03,58.0,100,Avoid,Compounder,False
-ADP,Enterprise_SaaS,"Automatic Data Processing, Inc.",315.21,19.6,5.69,29.0,26.7,48.8,1.7,6.8,6.1,-12.9,1.6,35.1,,,332.3,0.35,14.26,2026-12-03,66.4,60,Buy,Neutral,False
-PAYX,Enterprise_SaaS,"Paychex, Inc.",115.3,23.7,6.77,28.6,39.9,74.4,3.3,9.2,5.9,-12.8,4.4,34.5,,,375.1,1.2,11.42,2026-12-03,72.6,60,Buy,Neutral,False
-FIVN,Enterprise_SaaS,"Five9, Inc.",25.54,7.66,1.67,21.8,5.7,54.6,2.3,13.8,13.1,7.9,9.9,34.9,,12.3,426.6,1.02,10.34,2026-12-03,60.6,100,Buy,Exposed,False
-SSNC,Enterprise_SaaS,"SS&C Technologies Holdings, Inc",76.43,17.52,3.75,21.4,23.8,48.2,0.6,5.9,7.8,1.8,5.5,29.2,,7.6,232.2,3.31,4.96,2026-12-03,60.6,80,Buy,Neutral,False
-MANH,Enterprise_SaaS,"Manhattan Associates, Inc.",256.65,45.43,12.76,28.1,24.9,55.9,3.0,12.1,11.0,14.1,12.0,39.1,,12.5,290.6,-0.5,,2026-12-03,72.4,20,Watch,Neutral,False
-GTLB,DevOps,GitLab Inc.,54.14,24.25,7.13,29.4,-8.1,85.0,-0.5,31.1,20.2,16.1,42.9,49.6,,24.9,428.1,,,2026-12-03,78.2,40,Watch,Compounder,False
-PD,DevOps,"PagerDuty, Inc.",14.68,9.38,2.22,23.6,6.8,85.0,3.9,9.9,0.8,25.1,18.6,24.4,,25.7,428.3,-1.25,7.23,2026-12-03,70.4,80,Buy,Neutral,False
-PLTR,Enterprise_AI,Palantir Technologies Inc.,181.77,161.22,58.67,36.4,45.6,84.7,3.8,32.9,95.9,23.5,37.3,132.3,,7.7,1572.8,-3.08,,2026-12-03,94.4,20,Watch,Disruptor,False
-SNOW,Enterprise_AI,Snowflake Inc.,283.64,57.77,18.49,32.0,-22.4,67.0,1.9,31.4,35.1,-5.4,-0.2,67.1,,36.2,578.5,,-124.88,2026-12-03,82.6,60,Buy,Disruptor,False
-DDOG,Enterprise_AI,"Datadog, Inc.",190.53,60.82,15.16,24.9,2.4,79.6,0.7,26.9,35.2,1.2,5.6,60.1,,36.2,528.2,-23.06,15.4,2026-12-03,79.2,60,Buy,Compounder,False
-MDB,Enterprise_AI,"MongoDB, Inc.",260.02,29.55,6.33,21.4,1.3,72.9,-1.0,24.3,24.4,10.9,21.9,45.8,,24.4,500.2,-34.79,21.44,2026-12-03,76.4,80,Buy,Compounder,False
-ZS,Enterprise_AI,"Zscaler, Inc.",302.75,44.08,13.56,30.8,-3.1,77.0,-0.8,27.5,20.5,7.7,2.6,51.3,,25.7,403.9,-32.03,17.57,2026-12-03,78.0,60,Buy,Compounder,False
+CRM,Enterprise_SaaS,"Salesforce, Inc.",182.88,10.23,4.13,40.4,21.5,77.3,4.3,9.8,10.8,7.5,14.5,51.2,,13.6,527.3,2.4,,2026-12-04,83.0,60,Buy,Compounder,False
+HUBS,Enterprise_SaaS,"HubSpot, Inc.",191.42,12.68,2.31,18.2,5.5,83.0,1.6,21.8,17.1,5.6,7.9,35.3,,25.3,403.9,-4.84,252.92,2026-12-04,65.8,80,Buy,Compounder,False
+WDAY,Enterprise_SaaS,"Workday, Inc.",170.55,12.88,3.95,30.6,12.8,75.9,3.2,15.4,11.2,8.1,8.3,41.8,,25.7,498.0,0.33,14.97,2026-12-04,79.4,80,Buy,Exposed,False
+INTU,Enterprise_SaaS,Intuit Inc.,272.51,10.72,3.38,31.6,29.8,80.6,2.0,14.3,12.1,6.9,6.9,43.7,,15.4,1178.3,0.33,28.11,2026-12-04,82.0,80,Buy,Compounder,False
+NOW,Enterprise_SaaS,"ServiceNow, Inc.",87.75,16.49,6.15,37.3,12.8,73.1,-0.8,22.4,20.5,5.3,4.1,57.8,,19.2,528.7,1.18,140.65,2026-12-04,78.6,60,Buy,Compounder,False
+ADBE,Enterprise_SaaS,Adobe Inc.,217.81,9.19,3.31,36.0,36.3,89.3,1.6,10.5,12.9,13.5,-0.6,48.9,,16.5,828.1,0.12,37.71,2026-12-04,81.8,80,Buy,Compounder,False
+TEAM,Enterprise_SaaS,Atlassian Corporation,142.33,18.0,5.2,28.9,7.6,85.8,2.8,23.0,23.7,15.8,-3.8,52.6,,47.3,519.7,0.16,13.77,2026-12-04,71.8,60,Buy,Compounder,False
+SAP,Enterprise_SaaS,SAP  SE,202.2,23.21,5.91,25.5,29.1,73.6,0.1,7.6,13.2,5.6,6.7,38.7,,16.8,348.3,-0.03,24.91,2026-12-04,73.8,60,Buy,Exposed,False
+PAYC,Enterprise_SaaS,"Paycom Software, Inc.",248.94,19.46,5.4,27.8,33.9,88.4,-1.4,14.3,10.2,1.5,3.1,38.0,,12.9,379.7,0.75,245.56,2026-12-04,71.2,60,Buy,Neutral,False
+PCTY,Enterprise_SaaS,Paylocity Holding Corporation,183.14,18.28,5.24,28.7,21.7,68.9,0.4,14.7,10.7,4.3,5.8,39.4,,12.2,263.0,-0.02,,2026-12-04,72.2,60,Buy,Neutral,False
+NICE,Enterprise_SaaS,NICE Ltd,86.63,8.73,1.5,17.2,17.2,64.0,-2.2,10.5,8.0,7.5,2.9,25.2,,11.5,325.0,-0.34,,2026-12-04,58.0,100,Avoid,Compounder,False
+ADP,Enterprise_SaaS,"Automatic Data Processing, Inc.",315.21,19.6,5.69,29.0,26.7,48.8,1.7,6.8,6.1,-12.9,1.6,35.1,,,332.3,0.35,14.26,2026-12-04,66.4,60,Buy,Neutral,False
+PAYX,Enterprise_SaaS,"Paychex, Inc.",115.3,23.7,6.77,28.6,39.9,74.4,3.3,9.2,5.9,-12.8,4.4,34.5,,,375.1,1.2,11.42,2026-12-04,72.6,60,Buy,Neutral,False
+FIVN,Enterprise_SaaS,"Five9, Inc.",25.54,7.66,1.67,21.8,5.7,54.6,2.3,13.8,13.1,7.9,9.9,34.9,,12.3,426.6,1.02,10.34,2026-12-04,60.6,100,Buy,Exposed,False
+SSNC,Enterprise_SaaS,"SS&C Technologies Holdings, Inc",76.43,17.52,3.75,21.4,23.8,48.2,0.6,5.9,7.8,1.8,5.5,29.2,,7.6,232.2,3.31,4.96,2026-12-04,60.6,80,Buy,Neutral,False
+MANH,Enterprise_SaaS,"Manhattan Associates, Inc.",256.65,45.43,12.76,28.1,24.9,55.9,3.0,12.1,11.0,14.1,12.0,39.1,,12.5,290.6,-0.5,,2026-12-04,72.4,20,Watch,Neutral,False
+GTLB,DevOps,GitLab Inc.,54.14,24.25,7.13,29.4,-8.1,85.0,-0.5,31.1,20.2,16.1,42.9,49.6,,24.9,428.1,,,2026-12-04,78.2,40,Watch,Compounder,False
+PD,DevOps,"PagerDuty, Inc.",14.69,8.55,2.21,25.9,7.7,84.5,3.9,9.9,1.2,25.1,18.6,27.1,,25.6,429.6,-1.15,7.96,2026-12-04,70.4,80,Buy,Neutral,False
+PLTR,Enterprise_AI,Palantir Technologies Inc.,181.77,161.22,58.67,36.4,45.6,84.7,3.8,32.9,95.9,23.5,37.3,132.3,,7.7,1572.8,-3.08,,2026-12-04,94.4,20,Watch,Disruptor,False
+SNOW,Enterprise_AI,Snowflake Inc.,283.61,59.75,17.03,28.5,-18.5,66.6,1.9,31.4,43.1,-5.4,-0.2,71.6,,33.1,657.5,,-110.16,2026-12-04,87.0,60,Buy,Disruptor,False
+DDOG,Enterprise_AI,"Datadog, Inc.",190.53,60.82,15.16,24.9,2.4,79.6,0.7,26.9,35.2,1.2,5.6,60.1,,36.2,528.2,-23.06,15.4,2026-12-04,79.2,60,Buy,Compounder,False
+MDB,Enterprise_AI,"MongoDB, Inc.",260.02,29.55,6.33,21.4,1.3,72.9,-1.0,24.3,24.4,10.9,21.9,45.8,,24.4,500.2,-34.79,21.44,2026-12-04,76.4,80,Buy,Compounder,False
+ZS,Enterprise_AI,"Zscaler, Inc.",302.75,44.24,13.56,30.7,-2.9,77.0,-0.8,27.5,20.5,7.7,2.6,51.2,,25.7,403.9,-32.96,16.95,2026-12-04,78.0,60,Buy,Compounder,False
