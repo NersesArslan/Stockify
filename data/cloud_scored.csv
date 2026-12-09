@@ -1,13 +1,13 @@
 Ticker,Archetype,Name,Price,EV/FCF,EV/Revenue,FCF Margin,Op Margin,Gross Margin,GM Trend (3Y),Rev CAGR (3Y),Rev Growth (YoY),ROIC Trend (3Y),FCF Margin Trend (3Y),Rule of 40,NRR,R&D Intensity,Revenue per Employee ($K),Net Debt/EBITDA,Interest Coverage,Last Updated,Quality Score,Valuation Score,Verdict,AI Exposure,Growth Stage
-AMZN,Hyperscaler,"Amazon.com, Inc.",255.26,,3.7,-4.4,13.1,51.4,,,12.1,9.2,,7.7,,,486.8,1.04,80.79,2026-12-08,49.1,80,Avoid,Enabler,False
-MSFT,Hyperscaler,Microsoft Corporation,458.57,1160.56,10.03,0.9,47.1,67.7,,,18.8,-2.4,,19.7,,10.3,1553.6,0.34,67.42,2026-12-08,74.9,40,Watch,Compounder,False
-GOOGL,Hyperscaler,Alphabet Inc.,287.75,,7.27,-0.2,33.3,60.9,,,24.7,-0.2,,24.5,,13.0,2300.8,-0.62,252.06,2026-12-08,60.6,60,Buy,Compounder,False
-ORCL,Hyperscaler,Oracle Corporation,94.8,,5.96,-63.9,34.3,64.0,,,29.6,-2.3,,-34.3,,14.3,509.0,3.84,7.49,2026-12-08,52.0,80,Avoid,Compounder,False
-ANET,Network_Hardware,"Arista Networks, Inc.",191.2,75.7,19.11,25.2,43.8,62.9,,,58.5,-1.0,,83.7,,10.4,2324.6,-2.71,,2026-12-08,92.0,60,Buy,Enabler,False
-VRT,Data_Center_Infra,"Vertiv Holdings, LLC",174.77,22.6,5.1,22.6,21.1,38.1,,,61.2,17.5,,83.8,,,385.8,-0.11,37.03,2026-12-08,82.6,80,Buy,Enabler,False
-SMCI,Data_Center_Infra,"Super Micro Computer, Inc.",23.08,,0.32,-15.2,8.3,11.4,,,297.5,-17.0,,282.3,,1.4,7713.0,0.5,23.39,2026-12-08,40.0,100,Avoid,Enabler,False
-CLS,Data_Center_Infra,"Celestica, Inc.",188.73,26.0,1.14,4.4,8.3,11.5,,,82.5,20.6,,86.9,,0.6,765.9,-1.72,32.34,2026-12-08,51.6,80,Avoid,Enabler,False
-NBIS,Neocloud,Nebius Group N.V.,93.71,,16.49,-931.2,-18.7,76.0,,,571.3,-2.8,,-359.9,,8.1,1419.2,14.16,9.95,2026-12-08,43.7,60,Avoid,Enabler,True
-CRWV,Neocloud,"CoreWeave, Inc.",45.23,,8.82,-198.8,-0.5,66.8,,,168.2,,,-30.6,,,4516.2,11.91,4.23,2026-12-08,43.7,80,Avoid,Enabler,True
-IREN,Power_Campus,IREN LIMITED,13.27,,17.73,-1263.4,-72.9,73.4,,,-5.0,7.9,,-1268.4,,,1014.6,,-0.52,2026-12-08,57.3,80,Avoid,Enabler,True
-APLD,Power_Campus,Applied Digital Corporation,13.18,,8.62,-491.1,-26.3,21.6,,,322.4,29.6,,-168.7,,,3407.2,,-4.21,2026-12-08,29.3,100,Avoid,Enabler,True
+AMZN,Hyperscaler,"Amazon.com, Inc.",259.43,,3.76,-4.4,13.1,51.4,,,12.1,9.2,,7.7,,,486.8,1.04,80.79,2026-12-09,49.1,80,Avoid,Enabler,False
+MSFT,Hyperscaler,Microsoft Corporation,476.88,1205.97,10.42,0.9,47.1,67.7,,,18.8,-2.4,,19.7,,10.3,1553.6,0.34,67.42,2026-12-09,74.9,40,Watch,Compounder,False
+GOOGL,Hyperscaler,Alphabet Inc.,284.55,,7.18,-0.2,33.3,60.9,,,24.7,-0.2,,24.5,,13.0,2300.8,-0.62,252.06,2026-12-09,60.6,60,Buy,Compounder,False
+ORCL,Hyperscaler,Oracle Corporation,97.18,,6.06,-63.9,34.3,64.0,,,29.6,-2.3,,-34.3,,14.3,509.0,3.84,7.49,2026-12-09,52.0,60,Avoid,Compounder,False
+ANET,Network_Hardware,"Arista Networks, Inc.",193.62,76.72,19.37,25.2,43.8,62.9,,,58.5,-1.0,,83.7,,10.4,2324.6,-2.71,,2026-12-09,92.0,60,Buy,Enabler,False
+VRT,Data_Center_Infra,"Vertiv Holdings, LLC",178.85,23.13,5.22,22.6,21.1,38.1,,,61.2,17.5,,83.8,,,385.8,-0.11,37.03,2026-12-09,82.6,80,Buy,Enabler,False
+SMCI,Data_Center_Infra,"Super Micro Computer, Inc.",22.34,,0.31,-15.2,8.3,11.4,,,297.5,-17.0,,282.3,,1.4,7713.0,0.5,23.39,2026-12-09,40.0,100,Avoid,Enabler,False
+CLS,Data_Center_Infra,"Celestica, Inc.",191.35,26.41,1.16,4.4,8.3,11.5,,,82.5,20.6,,86.9,,0.6,765.9,-1.72,32.34,2026-12-09,51.6,80,Avoid,Enabler,False
+NBIS,Neocloud,Nebius Group N.V.,92.535,,16.34,-931.2,-18.7,76.0,,,571.3,-2.8,,-359.9,,8.1,1419.2,14.16,9.95,2026-12-09,43.7,60,Avoid,Enabler,True
+CRWV,Neocloud,"CoreWeave, Inc.",44.87,,8.79,-198.8,-0.5,66.8,,,168.2,,,-30.6,,,4516.2,11.91,4.23,2026-12-09,43.7,80,Avoid,Enabler,True
+IREN,Power_Campus,IREN LIMITED,13.35,,17.78,-1263.4,-72.9,73.4,,,-5.0,7.9,,-1268.4,,,1014.6,,-0.52,2026-12-09,57.3,80,Avoid,Enabler,True
+APLD,Power_Campus,Applied Digital Corporation,12.92,,8.53,-491.1,-26.3,21.6,,,322.4,29.6,,-168.7,,,3407.2,,-4.21,2026-12-09,29.3,100,Avoid,Enabler,True
