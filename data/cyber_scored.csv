@@ -1,14 +1,14 @@
 Ticker,Archetype,Name,Price,EV/FCF,EV/Revenue,FCF Margin,Op Margin,Gross Margin,GM Trend (3Y),Rev CAGR (3Y),Rev Growth (YoY),ROIC Trend (3Y),FCF Margin Trend (3Y),Rule of 40,NRR,R&D Intensity,Revenue per Employee ($K),Net Debt/EBITDA,Interest Coverage,Last Updated,Quality Score,Valuation Score,Verdict,AI Exposure,Growth Stage
-CRWD,ENDPOINT,"CrowdStrike Holdings, Inc.",255.14,124.1,44.98,36.2,-1.3,75.4,,,28.3,3.0,,64.5,,24.1,475.1,-23.68,6.85,2026-12-19,81.2,20,Watch,Compounder,False
-S,ENDPOINT,"SentinelOne, Inc.",34.01,38.51,10.02,26.0,-22.3,72.3,,,21.5,11.0,,47.5,,28.1,398.1,,,2026-12-19,66.9,60,Buy,Compounder,False
-PANW,NETWORK,"Palo Alto Networks, Inc.",487.45,89.25,32.11,36.0,4.9,69.0,,,39.2,-6.6,,75.2,,20.5,557.4,-0.21,,2026-12-19,79.2,40,Watch,Compounder,False
-FTNT,NETWORK,"Fortinet, Inc.",189.82,54.35,17.16,31.6,32.9,79.8,,,20.5,-56.8,,52.1,,10.3,507.1,-1.54,137.0,2026-12-19,88.6,60,Buy,Compounder,False
-CHKP,NETWORK,Check Point Software Technologi,176.25,24.87,6.46,26.0,28.3,87.2,,,-1.1,-12.8,,24.9,,16.6,403.9,-0.22,408.05,2026-12-19,76.9,80,Buy,Neutral,False
-OKTA,IDENTITY,"Okta, Inc.",223.88,35.71,11.68,32.7,10.0,78.9,,,12.4,9.5,,45.1,,20.2,497.2,-5.61,98.0,2026-12-19,79.2,60,Buy,Compounder,False
-SAIL,IDENTITY,"SailPoint, Inc.",27.39,41.44,12.71,30.7,-19.4,66.6,,,16.5,,,47.2,,18.4,375.4,,-0.95,2026-12-19,70.1,60,Buy,Compounder,False
-QLYS,DATA_SEC,"Qualys, Inc.",240.47,31.07,10.99,35.4,34.5,83.3,,,10.7,-4.7,,46.1,,16.3,263.4,-1.8,,2026-12-19,84.7,60,Buy,Neutral,False
-VRNT,DATA_SEC,Verint Systems Inc.,20.51,13.46,1.7,12.6,2.0,70.9,,,-1.0,,,11.6,,,241.6,2.48,,2026-12-19,55.1,100,Avoid,Neutral,False
-TENB,DATA_SEC,"Tenable Holdings, Inc.",57.18,23.68,5.92,25.0,5.7,78.1,,,9.5,7.3,,34.5,,21.0,535.1,6.16,1.97,2026-12-19,64.0,80,Buy,Compounder,False
-GEN,DATA_SEC,Gen Digital Inc.,32.0,14.64,5.07,34.6,43.2,77.4,,,12.2,4.9,,46.8,,7.8,1340.5,3.02,4.39,2026-12-19,90.1,80,Buy,Neutral,False
-VRNS,DATA_SEC,"Varonis Systems, Inc.",49.87,35.71,7.89,22.1,-22.5,76.3,,,17.3,1.6,,39.4,,33.2,269.4,,-21.16,2026-12-19,62.2,80,Buy,Compounder,False
-RPD,DATA_SEC,"Rapid7, Inc.",20.34,11.61,1.91,16.4,3.1,69.1,,,-2.5,12.8,,13.9,,22.4,325.4,3.2,6.77,2026-12-19,56.8,100,Avoid,Neutral,False
+CRWD,ENDPOINT,"CrowdStrike Holdings, Inc.",256.12,124.58,45.15,36.2,-1.3,75.4,,,28.3,3.0,,64.5,,24.1,475.1,-23.68,6.85,2026-12-22,81.2,20,Watch,Compounder,False
+S,ENDPOINT,"SentinelOne, Inc.",34.05,38.56,10.03,26.0,-22.3,72.3,,,21.5,11.0,,47.5,,28.1,398.1,,,2026-12-22,66.9,60,Buy,Compounder,False
+PANW,NETWORK,"Palo Alto Networks, Inc.",493.26,90.32,32.5,36.0,4.9,69.0,,,39.2,-6.6,,75.2,,20.5,557.4,-0.21,,2026-12-22,79.2,40,Watch,Compounder,False
+FTNT,NETWORK,"Fortinet, Inc.",195.13,55.92,17.65,31.6,32.9,79.8,,,20.5,-56.8,,52.1,,10.3,507.1,-1.54,137.0,2026-12-22,88.6,60,Buy,Compounder,False
+CHKP,NETWORK,Check Point Software Technologi,177.69,25.07,6.52,26.0,28.3,87.2,,,-1.1,-12.8,,24.9,,16.6,403.9,-0.22,408.05,2026-12-22,76.9,80,Buy,Neutral,False
+OKTA,IDENTITY,"Okta, Inc.",224.23,35.77,11.7,32.7,10.0,78.9,,,12.4,9.5,,45.1,,20.2,497.2,-5.61,98.0,2026-12-22,79.2,60,Buy,Compounder,False
+SAIL,IDENTITY,"SailPoint, Inc.",28.73,43.51,13.35,30.7,-19.4,66.6,,,16.5,,,47.2,,18.4,375.4,,-0.95,2026-12-22,70.1,60,Buy,Compounder,False
+QLYS,DATA_SEC,"Qualys, Inc.",233.96,30.18,10.67,35.4,34.5,83.3,,,10.7,-4.7,,46.1,,16.3,263.4,-1.8,,2026-12-22,84.7,60,Buy,Neutral,False
+VRNT,DATA_SEC,Verint Systems Inc.,20.51,13.46,1.7,12.6,2.0,70.9,,,-1.0,,,11.6,,,241.6,2.48,,2026-12-22,55.1,100,Avoid,Neutral,False
+TENB,DATA_SEC,"Tenable Holdings, Inc.",55.64,23.08,5.77,25.0,5.7,78.1,,,9.5,7.3,,34.5,,21.0,535.1,6.16,1.97,2026-12-22,64.0,80,Buy,Compounder,False
+GEN,DATA_SEC,Gen Digital Inc.,32.26,14.73,5.1,34.6,43.2,77.4,,,12.2,4.9,,46.8,,7.8,1340.5,3.02,4.39,2026-12-22,90.1,80,Buy,Neutral,False
+VRNS,DATA_SEC,"Varonis Systems, Inc.",49.81,35.66,7.88,22.1,-22.5,76.3,,,17.3,1.6,,39.4,,33.2,269.4,,-21.16,2026-12-22,62.2,80,Buy,Compounder,False
+RPD,DATA_SEC,"Rapid7, Inc.",20.63,11.76,1.93,16.4,3.1,69.1,,,-2.5,12.8,,13.9,,22.4,325.4,3.2,6.77,2026-12-22,56.8,100,Avoid,Neutral,False
